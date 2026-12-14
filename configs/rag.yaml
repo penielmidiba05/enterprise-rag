@@ -1,0 +1,16 @@
+corpus_dir: data/corpus
+index_dir: indexes
+
+# Découpage
+chunk_size: 250
+chunk_overlap: 30
+
+embedding_model: intfloat/multilingual-e5-base
+top_k: 5
+
+llm:
+  backend: ollama
+  model: qwen3:8b
+  base_url: http://localhost:11434
+  temperature: 0.1
+  think: false   # désactive le mode « réflexion » des modèles qui en ont un

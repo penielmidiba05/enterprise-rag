@@ -226,3 +226,5 @@ __marimo__/
 /indexes/
 mlflow.db
 mlruns/
+
+*:Zone.Identifier
